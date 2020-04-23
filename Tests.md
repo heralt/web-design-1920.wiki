@@ -14,16 +14,16 @@ this was the first time we met, so I didn't have much of an idea how to start. S
 5. **Bonus:** From her schedule she takes out important days and different periods. Because day to day there aren't many changes.
 
 ## Results:
-Because she uses a screen-reader I downloaded one and used for a couple seconds and I noticed that it gave a lot of unnecessary information and I thought that tabbing through a site was really annoying. This made want to make using my product as simple as possible. 
+Because she uses a screen-reader I downloaded one and used for a couple seconds and I noticed that it gave a lot of unnecessary information, like tags and button, and I thought that tabbing through a site was really annoying. This made me want to create a product, of which the use was as simple as possible.
 
-To me this meant using the arrow keys to navigate the site. I also didn't like the way the screen-reader read the information, so opted to use a text-to-speech program to read to her what is on her schedule. 
+To me this meant using the arrow keys to navigate the site. I also didn't like the way the screen-reader read the information, the voice was very robotic, so opted to use a text-to-speech program to read to her what is on her schedule.  
 
-# Week 2: testing first prototype
+# Week 2: Pitching concept
 I found the tts program that I wanted to use, but configuring it was for use took more time then expected, so I just pitched my idea and asked a few questions to confirm my assumptions. I also watched her use the other prototypes to see what worked, what didn't work and things that made the user experience unpleasant. 
 
 ## Questions:
 1. Do you prefer arrow-keys over tabbing through a site?
-2. What do you hear when you use a screenreader on a site that reads stuff to you?
+2. What do you hear when you use a screenreader on a site that reads stuff to you using a text-to-speech program?
 
 ## Answers:
 1. I like using it when the scope of where the arrows can go to is limited to the site.
@@ -36,6 +36,29 @@ I found the tts program that I wanted to use, but configuring it was for use too
 ## After pitching idea:
 She was very enthusiastic about it. She told me it was very out-of-the-box. People usually immediately assume that they have to use a screenreader.
 
+# Week 3: testing first prototype
+This week my concept fell apart. This was the first time I could test my concept, because weeks prior I was still thinking of ideas and setting up the develop environment with the tts program. 
 
+This week I had basic functionalities working, so I wanted her to test the user experience. First I wanted her to go through the site one time, after that I gave small instructions to find out if she could easily extract information from the spoken words.
 
+## Questions: 
+1. Does the month tab give too much information at once?
+2. Do you want more controle over the spoken words(pause, play)?
+
+## Feedback:
+She give me feedback on the concept that I've shown her and I also noticed a few things that need improvement. 
+1. The month tab could be split up in more tabs(**period, when she works out, cycle matches**). This divides the information into smaller chunks, which makes the information more pleasant to listen to, because now it gives too much information at once.
+2. She needs more control over the spoken words. Right now when the app starts speaking, it doesn't stop until all the information is given. 
+3. The default speed of the words spoken needs to be increased, because some pauses are so long, that she might think that all the information was given.
+4. I made it possible for her to increase the speed of the words being spoken, but there was no feedback when the speed was increased. So, when she pushed the button to do so, she didn't know that something happened. This needed to be more clear.
+5. **What killed my concept** She can turn off the sound of the screen-reader, meaning it wont tell her what is currently highlighted, but she cannot(comfortably) turn off her screen-reader completely. This is what is needed to make my site useable. With the screen-reader on, the keyboard cannot be used the normal way. The arrowkeys are now used to highlight parts of the webpage using JAWS and so cannot be used the normal way. 
+
+To make my concept work for her, I have to find a way to overrule the JAWS program when my page gets loaded. 
+
+## Improvements:
+1. Split u the month tab into smaller chuncks.
+2. Make it possible to pauze, start and maybe re-start spoken words easier.
+3. Give feedback when word speed has increased.
+4. Increased the default word speed/remove long pauses.
+5. Overrule JAWS on pageload -_-
  
