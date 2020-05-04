@@ -5,13 +5,15 @@ this was the first time we met, so I didn't have much of an idea how to start. S
 1. How do you read your schedule now?
 2. Which sites do like the user experience of?
 3. What are the features that you like from that site?
+4. Are you completely blind?
 
 ## Answers:
 1. She reads it with her team partner.
 2. She really likes the NS site. 
 3. Gives a lot of information, which is nice but could also be annoying if she just needs to know one thing.
-4. **Bonus:** She almost always uses a screen-reader.
-5. **Bonus:** From her schedule she takes out important days and different periods. Because day to day there aren't many changes.
+4. I am able to see something if the contrast between background and text is big enough.
+5. **Bonus:** She almost always uses a screen-reader.
+6. **Bonus:** From her schedule she takes out important days and different periods. Because day to day there aren't many changes.
 
 ## Results:
 Because she uses a screen-reader I downloaded a browser extension screenreader and used it. I noticed that it gave a lot of unnecessary information, like tags and button, and I thought that tabbing through a site was really annoying. This made me want to create a product, of which the use was as simple as possible.
