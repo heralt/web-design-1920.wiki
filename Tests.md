@@ -14,11 +14,16 @@ this was the first time we met, so I didn't have much of an idea how to start. S
 5. **Bonus:** From her schedule she takes out important days and different periods. Because day to day there aren't many changes.
 
 ## Results:
-Because she uses a screen-reader I downloaded one and used for a couple seconds and I noticed that it gave a lot of unnecessary information, like tags and button, and I thought that tabbing through a site was really annoying. This made me want to create a product, of which the use was as simple as possible.
+Because she uses a screen-reader I downloaded a browser extension screenreader and used it. I noticed that it gave a lot of unnecessary information, like tags and button, and I thought that tabbing through a site was really annoying. This made me want to create a product, of which the use was as simple as possible.
 
 To me this meant using the arrow keys to navigate the site. I also didn't like the way the screen-reader read the information, the voice was very robotic, so opted to use a text-to-speech program to read to her what is on her schedule.  
 
 # Week 2: Pitching concept
+
+![](https://github.com/heralt/web-design-1920/blob/master/images/eerste%20itteratie.png)
+
+The idea that I wanted to create was a site with tabs that you can navigate over, using the arrow keys. Every tab would give different information about what is on her agenda. This week I got the tabs for the navigation to work, but because the person that I'm making this for is blind, I couldn't show her. 
+
 I found the tts program that I wanted to use, but configuring it was for use took more time then expected, so I just pitched my idea and asked a few questions to confirm my assumptions. I also watched her use the other prototypes to see what worked, what didn't work and things that made the user experience unpleasant. 
 
 ## Questions:
@@ -51,7 +56,7 @@ She give me feedback on the concept that I've shown her and I also noticed a few
 2. She needs more control over the spoken words. Right now when the app starts speaking, it doesn't stop until all the information is given. 
 3. The default speed of the words spoken needs to be increased, because some pauses are so long, that she might think that all the information was given.
 4. I made it possible for her to increase the speed of the words being spoken, but there was no feedback when the speed was increased. So, when she pushed the button to do so, she didn't know that something happened. This needed to be more clear.
-5. **What killed my concept** She can turn off the sound of the screen-reader, meaning it wont tell her what is currently highlighted, but she cannot(comfortably) turn off her screen-reader completely. This is what is needed to make my site useable. With the screen-reader on, the keyboard cannot be used the normal way. The arrowkeys are now used to highlight parts of the webpage using JAWS and so cannot be used the normal way. 
+5. **What killed my concept** She can turn off the sound of the screen-reader, meaning it wont tell her what is currently highlighted, but she cannot(comfortably) turn off her screen-reader completely. This is what is needed to make my site useable/user friendly. With the screen-reader on, the keyboard cannot be used the normal way. The arrowkeys are now used to highlight parts of the webpage using JAWS and so cannot be used the way I want to use them on my site. 
 
 To make my concept work for her, I have to find a way to overrule the JAWS program when my page gets loaded. 
 
