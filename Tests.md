@@ -18,7 +18,8 @@ this was the first time we met, so I didn't have much of an idea how to start wi
 7. **Bonus:** From her schedule she takes out important days and different periods. Because day to day there aren't many changes.
 
 ## result test 1:
-While the group was getting to know Larissa better, she didn't her screenreader so I downloaded a browser extension screenreader. While using it I noticed that it gave a lot of unnecessary information, like html tags and button, and I thought that tabbing through a site was really annoying. This made me want to create a product, of which the use was as simple as possible.
+
+While the group was getting to know Larissa better, she didn't use her screen-reader so I downloaded a browser extension screen-reader to experience what she usually experiences. While using it I noticed that it gave a lot of unnecessary information, like html tags and that I pressed the tab button. I found tabbing through the site and the overall screen-reader experience really annoying. This made me want to create a product, that was really simple but gives the necessary information in a pleasant way.
 
 To me this meant using the arrow keys to navigate the site and get the necessary information. I also didn't like the way the screen-reader read the information, the voice was very robotic, so opted to use a text-to-speech program to read to her what is on her schedule.  
 
