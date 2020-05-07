@@ -1,4 +1,4 @@
-# Week 1: getting to know each other.
+# :coffee: Week 1: getting to know each other.
 This was the first time we met, so I didn't have much of an idea how to start with creating a prototype. So, for the first meeting I wanted to get to know Larissa and learn more about her disability. The way she uses the internet now, the site that gives her the best experience and how she checks her schedule now. So, the team and Larissa just had a conversation where we all had questions, one member asked them and one person wrote down the answers. 
 
 ## Questions:
@@ -22,7 +22,7 @@ While the group was getting to know Larissa better, she didn't use her screen-re
 
 To me this meant using the arrow keys to navigate the site and get the necessary information. I also didn't like the way the screen-reader read the information, the voice was very robotic, so opted to use a text-to-speech program to read to her what is on her schedule.  
 
-# Week 2: Testing first prototypes
+# :memo: Week 2: Testing first prototypes
 
 ![](https://github.com/heralt/web-design-1920/blob/master/images/eerste%20itteratie.png)
 This week we had our first prototypes working, so everyone started testing them on Larissa. We sent the links to our prototypes to her and she opened them one by one. The person that created it would tell a short story about their product and then let her use it. Shen then gave feedback while using it and we also asked questions about certain things we wanted answered but she didn't mention.
@@ -46,7 +46,7 @@ I found the tts program that I wanted to use, but configuring it was for use too
 ## Result test 2:
 She was very enthusiastic about it. She told me it was very out-of-the-box. People usually immediately assume that they have to use a screenreader. This was a motivator, because setting up the tts program that I found was a pain.
 
-# Week 3: testing first prototype
+# :memo: Week 3: testing first prototype
 This week my concept fell apart. This was the first time I could let her hear some information, because week 1 I needed more information about her and week 2 I had the visuals but not the sound. 
 
 This week I had basic functionalities working, so I wanted her to test the user experience. First I wanted her to go through the site one time, after that I gave small instructions to find out if she could easily extract information from the spoken words. After she did that I asked her questions about her experience.
