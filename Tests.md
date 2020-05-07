@@ -1,5 +1,5 @@
 # Week 1: getting to know each other.
-this was the first time we met, so I didn't have much of an idea how to start with creating a prototype. So, for the first meeting I wanted to get to know Larissa and her disability. The way she uses the internet now, the site that gives her the best experience and how she checks her schedule now.
+This was the first time we met, so I didn't have much of an idea how to start with creating a prototype. So, for the first meeting I wanted to get to know Larissa and learn more about her disability. The way she uses the internet now, the site that gives her the best experience and how she checks her schedule now. So, the team and Larissa just had a conversation where we all had questions, one member asked them and one person wrote down the answers. 
 
 ## Questions:
 1. How do you read your schedule now?
@@ -17,17 +17,17 @@ this was the first time we met, so I didn't have much of an idea how to start wi
 6. **Bonus:** She almost always uses a screen-reader.
 7. **Bonus:** From her schedule she takes out important days and different periods. Because day to day there aren't many changes.
 
-## result test 1:
-
+## Result test 1:
 While the group was getting to know Larissa better, she didn't use her screen-reader so I downloaded a browser extension screen-reader to experience what she usually experiences. While using it I noticed that it gave a lot of unnecessary information, like html tags and that I pressed the tab button. I found tabbing through the site and the overall screen-reader experience really annoying. This made me want to create a product, that was really simple but gives the necessary information in a pleasant way.
 
 To me this meant using the arrow keys to navigate the site and get the necessary information. I also didn't like the way the screen-reader read the information, the voice was very robotic, so opted to use a text-to-speech program to read to her what is on her schedule.  
 
-# Week 2: Pitching concept
+# Week 2: Testing first prototypes
 
 ![](https://github.com/heralt/web-design-1920/blob/master/images/eerste%20itteratie.png)
+This week we had our first prototypes working, so everyone started testing them on Larissa. We sent the links to our prototypes to her and she opened them one by one. The person that created it would tell a short story about their product and then let her use it. Shen then gave feedback while using it and we also asked questions about certain things we wanted answered but she didn't mention.
 
-The idea that I wanted to create was a site with tabs that you can navigate over, using the arrow keys. Every tab would give different information about what is on her agenda. This week I got the tabs for the navigation to work, but because the person that I'm making this for is blind, I couldn't show her. 
+The idea that I wanted to create was a site with tabs **(dag, week, month)** that you can navigate over, using the arrow keys. Every tab would give different information about what is on her agenda. This week I got the tabs for the navigation to work, but because the person that I'm making this for is blind, I couldn't show her. 
 
 I found the tts program that I wanted to use, but configuring it was for use took more time then expected, so I just pitched my idea and asked a few questions to confirm my assumptions. I also watched her use the other prototypes to see what worked, what didn't work and things that made the user experience unpleasant. 
 
@@ -43,13 +43,13 @@ I found the tts program that I wanted to use, but configuring it was for use too
 1. She can choose the speed of the screenreader
 2. She enjoys personalized messages. Not too many.
 
-## conclusion:
-She was very enthusiastic about it. She told me it was very out-of-the-box. People usually immediately assume that they have to use a screenreader.
+## Result test 2:
+She was very enthusiastic about it. She told me it was very out-of-the-box. People usually immediately assume that they have to use a screenreader. This was a motivator, because setting up the tts program that I found was a pain.
 
 # Week 3: testing first prototype
-This week my concept fell apart. This was the first time I could test my concept, because weeks prior I was still thinking of ideas and setting up the develop environment with the tts program. 
+This week my concept fell apart. This was the first time I could let her hear some information, because week 1 I needed more information about her and week 2 I had the visuals but not the sound. 
 
-This week I had basic functionalities working, so I wanted her to test the user experience. First I wanted her to go through the site one time, after that I gave small instructions to find out if she could easily extract information from the spoken words.
+This week I had basic functionalities working, so I wanted her to test the user experience. First I wanted her to go through the site one time, after that I gave small instructions to find out if she could easily extract information from the spoken words. After she did that I asked her questions about her experience.
 
 ## Questions: 
 1. Does the month tab give too much information at once?
@@ -65,7 +65,7 @@ She give me feedback on the concept that I've shown her and I also noticed a few
 
 To make my concept work for her, I have to find a way to overrule the JAWS program when my page gets loaded. 
 
-## conclusion:
+## Result test 3:
 1. Split u the month tab into smaller chuncks.
 2. Make it possible to pauze, start and maybe re-start spoken words easier.
 3. Give feedback when word speed has increased.
