@@ -25,6 +25,7 @@ To me this meant using the arrow keys to navigate the site and get the necessary
 # :memo: Week 2: Testing first prototypes
 
 ![](https://github.com/heralt/web-design-1920/blob/master/images/eerste%20itteratie.png)
+
 This week we had our first prototypes working, so everyone started testing them on Larissa. We sent the links to our prototypes to her and she opened them one by one. The person that created it would tell a short story about their product and then let her use it. Shen then gave feedback while using it and we also asked questions about certain things we wanted answered but she didn't mention.
 
 The idea that I wanted to create was a site with tabs **(dag, week, month)** that you can navigate over, using the arrow keys. Every tab would give different information about what is on her agenda. This week I got the tabs for the navigation to work, but because the person that I'm making this for is blind, I couldn't show her. 
@@ -47,7 +48,7 @@ I found the tts program that I wanted to use, but configuring it was for use too
 She was very enthusiastic about it. She told me it was very out-of-the-box. People usually immediately assume that they have to use a screenreader. This was a motivator, because setting up the tts program that I found was a pain.
 
 # :memo: Week 3: testing first prototype
-This week my concept fell apart. This was the first time I could let her hear some information, because week 1 I needed more information about her and week 2 I had the visuals but not the sound. 
+This week my concept fell apart. This was the first time I could let her hear some information, because week 1 I needed more information about her and week 2 I had the visuals and controls but not the sound. 
 
 This week I had basic functionalities working, so I wanted her to test the user experience. First I wanted her to go through the site one time, after that I gave small instructions to find out if she could easily extract information from the spoken words. After she did that I asked her questions about her experience.
 
@@ -71,4 +72,10 @@ To make my concept work for her, I have to find a way to overrule the JAWS progr
 3. Give feedback when word speed has increased.
 4. Increased the default word speed/remove long pauses.
 5. Overrule JAWS on pageload -_-
- 
+
+## Week 4: implementing feedback
+![](https://github.com/heralt/web-design-1920/blob/master/images/tweede_itteratie.png)
+This week we didn't test with Larissa, but I used the feedback that I got from her and improved on the previous design. The week and month tabs have been split up into smaller chunks, giving Larissa less information at once. I increased the default speed of the spoken words, because last time it was too slow for her and she thought that the program was done with speaking when it wasn't. I put in a pause and resume option to give her more control over the spoken words.
+
+What I couldn't do:
+* Overrule jaws, this is way beyond the scope of the webdesign. The reason for this is that the screen-reader that she uses, is not just for browsers but is covered over her entire operating system. 
