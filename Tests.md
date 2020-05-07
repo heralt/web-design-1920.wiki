@@ -62,7 +62,7 @@ She give me feedback on the concept that I've shown her and I also noticed a few
 
 To make my concept work for her, I have to find a way to overrule the JAWS program when my page gets loaded. 
 
-## Improvements:
+## conclusion:
 1. Split u the month tab into smaller chuncks.
 2. Make it possible to pauze, start and maybe re-start spoken words easier.
 3. Give feedback when word speed has increased.
