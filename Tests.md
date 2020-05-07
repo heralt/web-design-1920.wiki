@@ -1,24 +1,26 @@
 # Week 1: getting to know each other.
-this was the first time we met, so I didn't have much of an idea how to start. So, for the first meeting I wrote down a few questions about her disability and how she copes with it. 
+this was the first time we met, so I didn't have much of an idea how to start with creating a prototype. So, for the first meeting I wanted to get to know Larissa and her disability. The way she uses the internet now, the site that gives her the best experience and how she checks her schedule now.
 
 ## Questions:
 1. How do you read your schedule now?
 2. Which sites do like the user experience of?
 3. What are the features that you like from that site?
 4. Are you completely blind?
+5. What information do you need from the annual planning 
 
 ## Answers:
 1. She reads it with her team partner.
-2. She really likes the NS site. 
+2. She enjoys using the NS website. 
 3. Gives a lot of information, which is nice but could also be annoying if she just needs to know one thing.
 4. I am able to see something if the contrast between background and text is big enough.
-5. **Bonus:** She almost always uses a screen-reader.
-6. **Bonus:** From her schedule she takes out important days and different periods. Because day to day there aren't many changes.
+5. training camps, dates of important matches and the type of the training periods. Usually not days, because she also gets a week schedule very week.
+6. **Bonus:** She almost always uses a screen-reader.
+7. **Bonus:** From her schedule she takes out important days and different periods. Because day to day there aren't many changes.
 
-## conclusion:
-Because she uses a screen-reader I downloaded a browser extension screenreader and used it. I noticed that it gave a lot of unnecessary information, like tags and button, and I thought that tabbing through a site was really annoying. This made me want to create a product, of which the use was as simple as possible.
+## result test 1:
+While the group was getting to know Larissa better, she didn't her screenreader so I downloaded a browser extension screenreader. While using it I noticed that it gave a lot of unnecessary information, like html tags and button, and I thought that tabbing through a site was really annoying. This made me want to create a product, of which the use was as simple as possible.
 
-To me this meant using the arrow keys to navigate the site. I also didn't like the way the screen-reader read the information, the voice was very robotic, so opted to use a text-to-speech program to read to her what is on her schedule.  
+To me this meant using the arrow keys to navigate the site and get the necessary information. I also didn't like the way the screen-reader read the information, the voice was very robotic, so opted to use a text-to-speech program to read to her what is on her schedule.  
 
 # Week 2: Pitching concept
 
