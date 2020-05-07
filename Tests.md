@@ -15,7 +15,7 @@ this was the first time we met, so I didn't have much of an idea how to start. S
 5. **Bonus:** She almost always uses a screen-reader.
 6. **Bonus:** From her schedule she takes out important days and different periods. Because day to day there aren't many changes.
 
-## Results:
+## conclusion:
 Because she uses a screen-reader I downloaded a browser extension screenreader and used it. I noticed that it gave a lot of unnecessary information, like tags and button, and I thought that tabbing through a site was really annoying. This made me want to create a product, of which the use was as simple as possible.
 
 To me this meant using the arrow keys to navigate the site. I also didn't like the way the screen-reader read the information, the voice was very robotic, so opted to use a text-to-speech program to read to her what is on her schedule.  
@@ -40,7 +40,7 @@ I found the tts program that I wanted to use, but configuring it was for use too
 1. She can choose the speed of the screenreader
 2. She enjoys personalized messages. Not too many.
 
-## After pitching idea:
+## conclusion:
 She was very enthusiastic about it. She told me it was very out-of-the-box. People usually immediately assume that they have to use a screenreader.
 
 # Week 3: testing first prototype
